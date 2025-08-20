@@ -1,0 +1,19 @@
+meta {
+  name: Report - Sales
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{uri}}/api/report/expenses?format=excel
+  body: none
+  auth: bearer
+}
+
+params:query {
+  format: excel
+}
+
+auth:bearer {
+  token: {{token}}
+}

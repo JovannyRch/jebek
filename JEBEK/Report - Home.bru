@@ -1,0 +1,19 @@
+meta {
+  name: Report - Home
+  type: http
+  seq: 12
+}
+
+get {
+  url: {{uri}}/api/report?filter=week
+  body: none
+  auth: bearer
+}
+
+params:query {
+  filter: week
+}
+
+auth:bearer {
+  token: {{token}}
+}

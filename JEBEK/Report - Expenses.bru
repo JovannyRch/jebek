@@ -1,0 +1,21 @@
+meta {
+  name: Report - Expenses
+  type: http
+  seq: 17
+}
+
+get {
+  url: {{uri}}/api/report/expenses?format=excel&start_date=2025-04-01&end_date=2025-04-30
+  body: none
+  auth: bearer
+}
+
+params:query {
+  format: excel
+  start_date: 2025-04-01
+  end_date: 2025-04-30
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,15 @@
+meta {
+  name: Products - Get all
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{uri}}/api/products
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

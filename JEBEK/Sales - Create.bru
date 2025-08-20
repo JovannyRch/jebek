@@ -1,0 +1,23 @@
+meta {
+  name: Sales - Create
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{uri}}/api/sales
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "product_id": 3,
+    "quantity": 4,
+    "date": "2025-04-10"
+  }
+}

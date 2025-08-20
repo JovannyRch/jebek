@@ -1,0 +1,19 @@
+meta {
+  name: Report - Products
+  type: http
+  seq: 15
+}
+
+get {
+  url: {{uri}}/api/report/products?format=pdf
+  body: none
+  auth: bearer
+}
+
+params:query {
+  format: pdf
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,15 @@
+meta {
+  name: Stats - Sales
+  type: http
+  seq: 18
+}
+
+get {
+  url: {{uri}}/api/statics/sales
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

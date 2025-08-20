@@ -1,0 +1,25 @@
+meta {
+  name: Expense - List
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{uri}}/api/expenses?search=Luz
+  body: json
+  auth: bearer
+}
+
+query {
+  search: Luz
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "amount": 950
+  }
+}

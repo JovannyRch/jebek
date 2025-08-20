@@ -1,0 +1,22 @@
+meta {
+  name: Expense - Update
+  type: http
+  seq: 10
+}
+
+post {
+  url: {{uri}}/api/expenses
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "concept": "Pago luz",
+    "amount": 1000
+  }
+}

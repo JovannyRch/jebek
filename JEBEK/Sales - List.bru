@@ -1,0 +1,15 @@
+meta {
+  name: Sales - List
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{uri}}/api/sales
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
